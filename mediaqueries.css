@@ -1,0 +1,144 @@
+/* Media Queries for Responsive Design */
+
+@media screen and (max-width: 1200px) {
+    #desktop-nav {
+        display: none;
+    }
+
+    #hamburger-nav {
+        display: flex;
+    }
+
+    section {
+        padding: 4.25rem 1.5rem;
+    }
+
+    #profile {
+        gap: 2.5rem;
+        min-height: auto;
+        padding-top: 3rem;
+        padding-bottom: 3.5rem;
+    }
+
+    #profile .section_pic-container {
+        width: 290px;
+        height: 350px;
+    }
+
+    #about .section-container {
+        grid-template-columns: 260px 1fr;
+        gap: 2.25rem;
+    }
+
+    #about .section_pic-container {
+        height: 320px;
+    }
+
+    #projects .about-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 900px) {
+    #profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 2.25rem;
+    }
+
+    #profile .section_text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    #profile .section_text_p1,
+    #profile .title,
+    #profile .section_text_p2 {
+        text-align: center;
+    }
+
+    #profile .btn-container,
+    #profile #socials-container {
+        justify-content: center;
+    }
+
+    #about .section-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    #about .section_pic-container {
+        width: 260px;
+        height: 310px;
+        margin: 0 auto;
+    }
+
+    #skills .about-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    section {
+        padding: 3.5rem 1.15rem;
+    }
+
+    .logo {
+        font-size: 1rem;
+    }
+
+    #profile .section_pic-container {
+        width: 240px;
+        height: 290px;
+    }
+
+    #profile .section_text_p2 {
+        font-size: 1.05rem;
+    }
+
+    #about .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    #skills .details-container {
+        padding: 1.35rem;
+    }
+
+    #skills .article-container {
+        grid-template-columns: 1fr;
+    }
+
+    #projects .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .showcase-card {
+        padding: 1.35rem;
+    }
+
+    .showcase-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info-upper-container {
+        width: 100%;
+        padding: 1.1rem;
+        border-radius: var(--radius-md);
+    }
+
+    .contact-info-container {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .contact-info-container p {
+        font-size: 0.88rem;
+        word-break: break-word;
+    }
+
+    footer .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem 1.25rem;
+    }
+}

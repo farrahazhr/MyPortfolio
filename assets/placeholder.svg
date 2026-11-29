@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Photo placeholder">
+  <rect width="800" height="500" fill="#f7f6f5" />
+  <rect x="24" y="24" width="752" height="452" rx="18" fill="none" stroke="#d8d4cf" stroke-width="2" stroke-dasharray="10 8" />
+  <g transform="translate(400 220)" fill="none" stroke="#ea6619" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-44" y="-32" width="88" height="64" rx="10" />
+    <circle cx="-16" cy="-10" r="7" />
+    <path d="M-34 22 L-8 -2 L10 14 L22 2 L36 22" />
+  </g>
+  <text x="400" y="295" text-anchor="middle" fill="#4a4542" font-family="Montserrat, Arial, sans-serif" font-size="20" font-weight="600">
+    Add Your Photo Here
+  </text>
+  <text x="400" y="325" text-anchor="middle" fill="#736c67" font-family="Montserrat, Arial, sans-serif" font-size="14">
+    Replace src in index.html with ./assets/your-image.jpg
+  </text>
+</svg>
